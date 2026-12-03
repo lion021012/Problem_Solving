@@ -11,7 +11,7 @@ int main() {
 	vector<pair<int, int>>L(N);
 	for (int i = 0;i < N;i++) cin >> L[i].first >> L[i].second;
 
-	vector<vector<int>>DP(N, vector<int>(N, 987654321));
+	vector<vector<int>>DP(N, vector<int>(N, pow(2,31) - 1));
 
 	for (int cnt = 1;cnt <= N; cnt++) {
 		for (int i = 0; i + cnt <= N; i++) {
